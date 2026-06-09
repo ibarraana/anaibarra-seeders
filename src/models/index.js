@@ -52,17 +52,17 @@ SalaHospitalizacion.hasMany(Cama, { foreignKey: 'numeroSala' })
 EnfermeroSala.belongsTo(SalaHospitalizacion, { foreignKey: 'numeroSala' })
 SalaHospitalizacion.hasMany(EnfermeroSala, { foreignKey: 'numeroSala' })
 
-EnfermerosSalas.belongsTo(Enfermero, { foreignKey: 'codigoEnfermero' })
-Enfermero.hasMany(EnfermerosSalas, { foreignKey: 'codigoEnfermero' })
+EnfermeroSala.belongsTo(Enfermero, { foreignKey: 'codigoEnfermero' })
+Enfermero.hasMany(EnfermeroSala, { foreignKey: 'codigoEnfermero' })
 
-Tratamientos.belongsTo(HistorialMedico, { foreignKey: 'idHistorialMedico' })
-HistorialMedico.hasMany(Tratamientos, { foreignKey: 'idHistorialMedico' })
+Tratamiento.belongsTo(HistorialMedico, { foreignKey: 'idHistorialMedico' })
+HistorialMedico.hasMany(Tratamiento, { foreignKey: 'idHistorialMedico' })
 
-Tratamientos.belongsTo(Medico, { foreignKey: 'numeroMatriculaMedico' })
-Medico.hasMany(Tratamientos, { foreignKey: 'numeroMatriculaMedico' })
+Tratamiento.belongsTo(Medico, { foreignKey: 'numeroMatriculaMedico' })
+Medico.hasMany(Tratamiento, { foreignKey: 'numeroMatriculaMedico' })
 
-Tratamientos.belongsTo(Enfermero, { foreignKey: 'codigoEnfermero' })
-Enfermero.hasMany(Tratamientos, { foreignKey: 'codigoEnfermero' })
+Tratamiento.belongsTo(Enfermero, { foreignKey: 'codigoEnfermero' })
+Enfermero.hasMany(Tratamiento, { foreignKey: 'codigoEnfermero' })
 
 export {
     Paciente,

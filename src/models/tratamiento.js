@@ -19,11 +19,7 @@ const Tratamientos = sequelize.define('Tratamientos', {
   codigoEnfermero: { 
     type: DataTypes.INTEGER,
     primaryKey: true,
-    allowNull: false,
-    references: {
-        model: Enfermeros,
-        key: 'codigoEnfermero'
-    }
+    allowNull: false
   },
   fecha: { 
     type: DataTypes.DATE,
